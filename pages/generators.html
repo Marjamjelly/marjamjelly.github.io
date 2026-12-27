@@ -1,9 +1,15 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
   <head>
+    <meta charset="utf-8" />
     <title>Generators</title>
+    <script src="https://cjrtnc.leaningtech.com/5.1/loader.js"></script>
   </head>
   <body>
-    <script async src="https://www.mycompiler.io/static/js/embedv2.js#id:AXXWuO3d9R8"></script>
+    <script type="module">
+      await cheerpjInit();
+      cheerpjCreateDisplay(800, 600);
+      await cheerpjRunJar("generator.jar");
+    </script>
   </body>
 </html>
